@@ -29,3 +29,8 @@ five-year unlevered FCF model on real AAPL data, with CAPM-based WACC, Gordon te
 ## 6. [Euro-area macro dashboard](MacroData%20Dashboard/)
 
 interactive dashboard on Eurostat/ECB data for Italy, Germany, France, Spain and the euro area, with Okun's law regressions and a Taylor rule for the ECB.
+
+## 7. [Fundamental analysis scorecard](Fundamental%20Analysis/)
+
+peer comparison of Nvidia, AMD and Micron on ~40 metrics with sector benchmarks, GOOD/AVG/BAD signals, Piotroski and Altman scores, relative fair value and a one-page PDF report.
+
