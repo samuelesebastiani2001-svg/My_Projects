@@ -34,3 +34,7 @@ interactive dashboard on Eurostat/ECB data for Italy, Germany, France, Spain and
 
 peer comparison of Nvidia, AMD and Micron on ~40 metrics with sector benchmarks, GOOD/AVG/BAD signals, Piotroski and Altman scores, relative fair value and a one-page PDF report.
 
+## 8. [Pivot tables on euro-area macro data](Pivot_Macrodata/)
+
+pivot tables, pivot charts and slicers on ~4,000 Eurostat/ECB observations (inflation, unemployment, GDP growth, bond spreads, ECB rate) for Italy, Germany, France, Spain and the euro area, 2010–2026.
+
