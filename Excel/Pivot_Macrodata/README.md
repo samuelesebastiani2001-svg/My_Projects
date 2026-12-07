@@ -8,8 +8,8 @@ Practice project on **pivot tables**, using real macroeconomic data for Italy, G
 - **Indicators:** inflation (% y/y), unemployment (%), 10Y yield (%), spread vs Bund (bp), ECB deposit rate (%), real GDP growth (% y/y, quarterly).
 
 ## Pivot tables built
-| Sheet | Question | Pivot layout |
-|---|---|---|
+| Sheet | Question | 
+|---|---|
 | Task 1 | Average inflation by year and country 
 | Task 2 | Highest and lowest unemployment rate per country 
 | Task 3 | Average spread vs the Bund by year 
